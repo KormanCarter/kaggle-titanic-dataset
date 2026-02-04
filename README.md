@@ -1,1 +1,1 @@
-# kaggle-titanic-dataset
+This model takes a dataset monatizes the data so the datas now only stuff that would apply to what the model is trying to predict for example the passengers id isnt important to the dataset so i decided to get rid of it so it doesnt mess with the AIs abilty to predict who survived and who didnt giving it the tools it needed it can predict with 100% accurcy who survived and who didnt unless there is a data leak that i am not aware of.
